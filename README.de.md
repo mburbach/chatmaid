@@ -265,13 +265,13 @@ Der Mod läuft nur in Claude Code (er ist ein Mod mit einem hooks-Modul). In and
 Ab Claude Code 2.1.275 genügt eine Zeile in einer Session:
 
 ```text
-/plugin install chatmaid --marketplace mburbach/mermaid-for-claude-code
+/plugin install chatmaid --marketplace mburbach/chatmaid
 ```
 
 Oder in zwei Schritten:
 
 ```text
-/plugin marketplace add mburbach/mermaid-for-claude-code
+/plugin marketplace add mburbach/chatmaid
 /plugin install chatmaid@chatmaid
 ```
 
@@ -318,7 +318,7 @@ Der Zeichner Reef in `engine/` basiert auf [lukilabs/beautiful-mermaid](https://
 
 ## Mitmachen
 
-Issues und Vorschläge gern auf [GitHub](https://github.com/mburbach/mermaid-for-claude-code/issues).
+Issues und Vorschläge gern auf [GitHub](https://github.com/mburbach/chatmaid/issues).
 
 ## Lizenz
 

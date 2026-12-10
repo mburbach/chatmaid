@@ -1,6 +1,6 @@
 # Architecture
 
-chatmaid (repository mermaid-for-claude-code) is a Claude Code mod. It draws Mermaid diagrams as text
+chatmaid is a Claude Code mod. It draws Mermaid diagrams as text
 pictures in the chat, without a browser and without dependencies. The mod runs
 inside the Claude Code engine, which has no Node.js; it only talks to the
 engine through hooks and the `$` interface.
