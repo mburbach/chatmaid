@@ -1,0 +1,14 @@
+{
+  "name": "chatmaid",
+  "description": "Mermaid diagrams as text pictures in the Claude Code chat.",
+  "owner": {
+    "name": "mburbach"
+  },
+  "plugins": [
+    {
+      "name": "chatmaid",
+      "source": "./",
+      "description": "Shows Mermaid diagrams as text pictures directly in the Claude Code chat, without dependencies."
+    }
+  ]
+}

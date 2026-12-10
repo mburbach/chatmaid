@@ -1,0 +1,18 @@
+{
+  "name": "chatmaid",
+  "version": "0.1.0",
+  "description": "Shows Mermaid diagrams as text pictures directly in the Claude Code chat, without dependencies.",
+  "author": {
+    "name": "mburbach"
+  },
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "userConfig": {
+    "ascii": {
+      "type": "boolean",
+      "title": "ASCII only",
+      "description": "Draws diagrams with +-|> only instead of box drawing lines, for terminals without Unicode. Applies to show_diagram and /mermaid.",
+      "default": false
+    }
+  }
+}
